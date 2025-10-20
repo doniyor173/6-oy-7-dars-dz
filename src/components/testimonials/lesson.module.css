@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f5f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+    
+    .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        max-width: 1100px;
+        padding: 20px;
+    }
+    
+    .testimonial {
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        background-color: #733fc8;
+         color: white;
+    }
+    
+    .testimonialdark {
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        background-color: #333;
+        color: white;
+        
+    }
+   
+    .testimonialwhitetall {
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        background-color: white;
+        color: black;
+        grid-row: span 2;
+      
+    }
+    .testimonialwhite {
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        background-color: white;
+        color: black;
+      
+    }
+
+    .testimonialblack {
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        background-color: white;
+        color: black;
+        background-color: #1a1a1a;
+        color: white;
+    }
+    
+    .header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .header img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+    
+    h3 {
+        margin: 10px 0;
+    }
+    
+    p.description {
+        opacity: 0.8;
+    }
+    
+
+    @media (max-width: 768px) {
+        .container {
+            display: flex;
+            flex-direction: column;
+            grid-row: span 1;
+        }
+       
+    }
+    
